@@ -39,7 +39,7 @@ LeaseEditor-Dnsmasq is the web interface for managing static DHCP reservations i
 - Search reservations and comments.
 - Preserve comments and unrecognized lines when saving, where supported by the file parser.
 - Suggest IPv4 addresses based on addresses found in the current reservation file.
-- Dark/light theme and English, German, and Spanish interface options.
+- Dark/light theme and English, German, Spanish, and Russian interface options.
 - Create a `.bak` backup before saving changes.
 - Optional button to restart the host's `dnsmasq` service in native Linux/systemd installations.
 - Configurable log levels: `DEBUG`, `INFO`, `WARN`, and `ERROR`.
