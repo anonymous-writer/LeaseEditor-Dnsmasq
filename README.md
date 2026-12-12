@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/anonymous-writer/LeaseEditor-Dnsmasq"><img src="https://img.shields.io/badge/GitHub-Repository-181717?logo=github" alt="GitHub Repository"></a>
-  <a href="https://hub.docker.com/r/anonymouswriter/leaseeditor-dnsmasq"><img src="https://img.shields.io/badge/Docker%20Hub-Image-2496ED?logo=docker" alt="Docker Hub Image"></a>
+  <a href="https://hub.docker.com/r/1968michael1968/leaseeditor-dnsmasq"><img src="https://img.shields.io/badge/Docker%20Hub-Image-2496ED?logo=docker" alt="Docker Hub Image"></a>
   <a href="https://github.com/anonymous-writer/LeaseEditor-Dnsmasq/pkgs/container/leaseeditor-dnsmasq"><img src="https://img.shields.io/badge/GHCR-Docker%20Image-2496ED?logo=docker" alt="GHCR Docker Image"></a>
   <img src="https://img.shields.io/badge/Go-1.27-00ADD8?logo=go" alt="Go 1.27">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2DA44E" alt="MIT License"></a>
@@ -22,6 +22,7 @@ LeaseEditor-Dnsmasq is the web interface for managing static DHCP reservations i
 ## Project links
 
 - [GitHub repository and documentation](https://github.com/anonymous-writer/LeaseEditor-Dnsmasq)
+- [Docker Hub image](https://hub.docker.com/r/1968michael1968/leaseeditor-dnsmasq)
 - [Related project: LeaseLens-Dnsmasq](https://github.com/anonymous-writer/LeaseLens-Dnsmasq) — a dashboard for viewing and monitoring active DHCP leases.
 - [Docker image on GitHub Container Registry](https://github.com/anonymous-writer/LeaseEditor-Dnsmasq/pkgs/container/leaseeditor-dnsmasq)
 - [MIT License](LICENSE)
